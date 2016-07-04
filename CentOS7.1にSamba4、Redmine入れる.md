@@ -39,7 +39,7 @@ Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: Checking for guest additions in VM...
 ==> default: Mounting shared folders...
     default: /vagrant => /Users/kuninet/redmine-centos7
-$
+kuninet-no-Mac-mini:redmine-centos7 kuninet$
 ```
 
 ## ひとまず、update
@@ -78,5 +78,15 @@ $ tar -zxvf samba-4.4.4.tar.gz
 $ cd samba-4.4.4
 $ ./configure
 $ make
+  :
+  Waf: Leaving directory `/home/vagrant/samba-4.4.4/bin'
+  'build' finished successfully (15m27.821s)
 $ make test
+$ sudo make install
+  :
+  'install' finished successfully (4m6.587s)
+```
+### このあたりで、スナップショットを...
+```
+$ vagrant shanpshot take centos7.1-samba-build
 ```
