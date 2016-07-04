@@ -98,3 +98,6 @@ Listing snapshots for 'default':
    Name: cantos7.1-init (UUID: xxxxxxxxx)
       Name: cantos7.1-samba-build (UUID: xxxxxx) *
 ```
+## 参考
+http://www.unix-power.net/centos7/samba4_install.html
+http://qiita.com/umchifre/items/502e155857613a9b50b4
