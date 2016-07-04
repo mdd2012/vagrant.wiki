@@ -126,3 +126,4 @@ Listing snapshots for 'default':
 ## 参考
 http://www.unix-power.net/centos7/samba4_install.html
 http://qiita.com/umchifre/items/502e155857613a9b50b4
+http://orebibou.com/2015/03/centos-7とsamba4で自宅用active-directory-domain-controller-ad-dcを構築する①-インスト/
