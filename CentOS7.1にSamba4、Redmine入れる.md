@@ -91,10 +91,10 @@ $ sudo make install
 $ vagrant snapshot take cantos7.1-samba-build
 Taking snapshot cantos7.1-samba-build
 0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...100%
-Snapshot taken. UUID: 48f28b65-c81b-4c63-9cda-cab65ce9b118
+Snapshot taken. UUID: xxxxxxxxxx
 
 $ vagrant snapshot list
 Listing snapshots for 'default':
-   Name: cantos7.1-init (UUID: ee9059f0-0233-46ce-a2c1-5a8b792e9560)
-      Name: cantos7.1-samba-build (UUID: 48f28b65-c81b-4c63-9cda-cab65ce9b118) *
+   Name: cantos7.1-init (UUID: xxxxxxxxx)
+      Name: cantos7.1-samba-build (UUID: xxxxxx) *
 ```
