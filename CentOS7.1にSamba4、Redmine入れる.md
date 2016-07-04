@@ -98,6 +98,27 @@ Listing snapshots for 'default':
    Name: cantos7.1-init (UUID: xxxxxxxxx)
       Name: cantos7.1-samba-build (UUID: xxxxxx) *
 ```
+
+### ホスト名を設定
+```/etc/sysconfig/network
+　HOSTNAME=dcsrv01
+```
+
+```/etc/hostname
+  dcsrv01
+```
+
+```/etc/resolv.conf
+  nameserver 127.0.0.1
+```
+
+```/etc/hosts
+127.0.0.1	dcdcsrv01
+#127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+#::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+```
+
+
 ## 参考
 http://www.unix-power.net/centos7/samba4_install.html
 http://qiita.com/umchifre/items/502e155857613a9b50b4
